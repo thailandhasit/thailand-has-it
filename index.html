@@ -1,0 +1,1000 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Thailand Has It — Bangkok & the North, from locals</title>
+<meta name="description" content="Gent & Fahsai are a local Thai couple from Bangkok, Chiang Mai and Lamphun, showing you the real Thailand. Short videos, local itineraries and guides.">
+<meta property="og:title" content="Thailand Has It">
+<meta property="og:description" content="Real Thailand, shown by people who actually live here.">
+<meta property="og:image" content="logo.png">
+<link rel="icon" type="image/png" href="logo.png">
+<link rel="apple-touch-icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --gold: #ffce00;
+    --red: #d14e28;
+    --green: #2a8c6e;
+    --ink: #1a1a18;
+    --cream: #f5f0e8;
+    --card: #ffffff;
+    --muted: #4a423d;
+
+    --font-display: 'Bebas Neue', 'Arial Narrow', sans-serif;
+    --font-accent: 'Instrument Serif', Georgia, serif;
+    --font-body: 'Liberation Sans', Arial, Helvetica, sans-serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { font-family: var(--font-body); background: var(--cream); color: var(--ink); line-height: 1.6; }
+  a { color: inherit; text-decoration: none; }
+  img { max-width: 100%; display: block; }
+  button { font: inherit; color: inherit; }
+
+  /* ===== Primary: Bebas Neue ===== */
+  .brand-name, .hero h1, .section-title, .card h3, .step h4, .num,
+  .eyebrow, .tag, .cta, .pill, .chip, .nav-links a, summary, .more,
+  .route-head h3, .stop-item h4, .stop-item .time, .route-meta dt, .map-link {
+    font-family: var(--font-display);
+    font-weight: 400;
+    letter-spacing: .03em;
+  }
+
+  /* ===== Secondary: Instrument Serif Italic ===== */
+  .hero h1 em, .section-title em, .sign, .stop-item .tip {
+    font-family: var(--font-accent);
+    font-style: italic;
+    font-weight: 400;
+    letter-spacing: 0;
+    text-transform: none;
+  }
+  .hero h1 em, .section-title em, .sign { color: var(--red); }
+  .hero h1 em, .section-title em { font-size: 1.12em; padding-left: .04em; }
+
+  /* ---------- Nav ---------- */
+  .nav {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 12px 6vw; background: var(--ink); color: var(--gold);
+    position: sticky; top: 0; z-index: 20;
+  }
+  .brand { display: flex; align-items: center; gap: 12px; }
+  .brand img { width: 46px; height: 46px; object-fit: contain; }
+  .brand-name { font-size: 1.7rem; letter-spacing: .05em; line-height: 1; padding-top: 3px; }
+  .nav-links { display: flex; gap: 22px; align-items: center; }
+  .nav-links a { font-size: 1.15rem; letter-spacing: .06em; }
+  .nav-links a:hover { color: var(--red); }
+  .nav-links .nav-cta { background: var(--gold); color: var(--ink); padding: 7px 16px 5px; border-radius: 99px; }
+  .nav-links .nav-cta:hover { background: var(--red); color: #fff; }
+  .menu-btn { display: none; background: none; border: 0; color: var(--gold); font-size: 1.6rem; cursor: pointer; }
+
+  /* ---------- Hero ---------- */
+  .hero {
+    padding: 70px 6vw; background: var(--gold); color: var(--ink);
+    display: grid; grid-template-columns: 1.5fr 1fr; gap: 40px; align-items: center;
+  }
+  .hero h1 { font-size: clamp(3.4rem, 10vw, 6.4rem); line-height: .92; max-width: 12ch; }
+  .hero p { margin-top: 22px; max-width: 52ch; font-size: 1.05rem; }
+  .hero .ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+  .hero-logo {
+    justify-self: center; width: 100%; max-width: 380px; aspect-ratio: 1;
+    border-radius: 50%; border: 3px solid var(--ink); box-shadow: 10px 10px 0 var(--ink);
+    transform: rotate(-4deg); transition: transform .3s ease; object-fit: contain; background: var(--gold);
+  }
+  .hero-logo:hover { transform: rotate(2deg) scale(1.02); }
+  .eyebrow {
+    display: inline-block; background: var(--ink); color: var(--gold);
+    font-size: 1rem; letter-spacing: .08em; padding: 5px 14px 3px; border-radius: 99px; margin-bottom: 22px;
+  }
+
+  /* ---------- Buttons ---------- */
+  .cta {
+    display: inline-block; font-size: 1.25rem; letter-spacing: .06em; padding: 12px 26px 10px;
+    border-radius: 99px; background: var(--ink); color: var(--gold); border: 2px solid var(--ink);
+    cursor: pointer; text-align: center;
+  }
+  .cta:hover { background: var(--red); border-color: var(--red); color: #fff; }
+  .cta.ghost { background: transparent; color: var(--ink); }
+  .cta.ghost:hover { background: var(--ink); border-color: var(--ink); color: var(--gold); }
+
+  /* ---------- Sections ---------- */
+  section { padding: 70px 6vw; scroll-margin-top: 70px; }
+  .section-title { font-size: clamp(2.3rem, 5.5vw, 3.6rem); line-height: 1; margin-bottom: 12px; }
+  .section-sub { color: var(--muted); max-width: 60ch; margin-bottom: 20px; font-size: 1.05rem; }
+  .white { background: var(--card); border-top: 2px solid var(--ink); border-bottom: 2px solid var(--ink); }
+
+  /* ---------- About ---------- */
+  .about { display: grid; grid-template-columns: 260px 1fr; gap: 48px; align-items: center; }
+  .about-photo {
+    width: 100%; aspect-ratio: 1/1.2; border-radius: 24px; border: 3px solid var(--ink); box-shadow: 8px 8px 0 var(--ink);
+    background: var(--gold); object-fit: cover;
+  }
+
+  /* ---------- Cards ---------- */
+  .grid { display: grid; gap: 22px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+  .card {
+    background: var(--card); border-radius: 18px; padding: 28px 24px; text-align: left;
+    border: 2px solid var(--ink); box-shadow: 6px 6px 0 var(--ink);
+    transition: transform .15s ease, box-shadow .15s ease;
+  }
+  button.card { cursor: pointer; width: 100%; }
+  .card:hover { transform: translate(-3px, -3px); box-shadow: 9px 9px 0 var(--ink); }
+  .card h3 { font-size: 1.7rem; line-height: 1.05; margin-bottom: 8px; }
+  .card p { font-size: .98rem; color: var(--muted); }
+  .more { display: inline-block; margin-top: 14px; font-size: 1.15rem; color: var(--red); }
+  .tag {
+    display: inline-block; font-size: .95rem; letter-spacing: .08em;
+    padding: 4px 10px 2px; border-radius: 6px; margin-bottom: 14px;
+  }
+  .t-ink { background: var(--ink); color: var(--gold); }
+  .t-green { background: var(--green); color: #fff; }
+  .t-gold { background: var(--gold); color: var(--ink); }
+  .t-red { background: var(--red); color: #fff; }
+
+  /* ---------- Horizontal Thumbnail Slider for Tips ---------- */
+  .tip-slider { display: grid; gap: 18px; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); }
+  .tip-slider::-webkit-scrollbar { height: 6px; }
+  .tip-slider::-webkit-scrollbar-thumb { background: var(--ink); border-radius: 99px; }
+  
+  .tip-thumb-card { display: none; }
+  .tip-thumb-card:hover { transform: translateY(-3px); }
+  .tip-thumb-img {
+    width: 100%; aspect-ratio: 9/14; object-fit: cover; background: #222;
+  }
+  .tip-thumb-content { padding: 8px; display: flex; flex-direction: column; justify-content: space-between; flex: 1; }
+  .tip-thumb-content h5 { font-family: var(--font-display); font-size: 0.9rem; letter-spacing: .04em; line-height: 1.1; margin-bottom: 4px; }
+
+  /* ---------- Chips (videos + routes) ---------- */
+  .chips { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 28px; }
+  .chip {
+    font-size: 1.05rem; letter-spacing: .06em; padding: 7px 16px 5px; border-radius: 99px;
+    border: 2px solid var(--ink); background: var(--card); cursor: pointer;
+  }
+  .chip.active, .chip:hover { background: var(--ink); color: var(--gold); }
+  .chip-secret { border-color: var(--red); color: var(--red); background: #fff5f2; }
+  .chip-secret.active, .chip-secret:hover { background: var(--red); color: #fff; }
+
+  /* ---------- Videos ---------- */
+  .videos { display: grid; gap: 18px; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); }
+  .video {
+    position: relative; aspect-ratio: 9/16; border-radius: 16px; overflow: hidden;
+    border: 2px solid var(--ink); box-shadow: 5px 5px 0 var(--ink); color: #fff;
+    background: var(--ink) center/cover no-repeat; display: flex; flex-direction: column; justify-content: flex-end; padding: 14px;
+    transition: transform .15s ease, box-shadow .15s ease;
+  }
+  .video:hover { transform: translate(-3px, -3px); box-shadow: 8px 8px 0 var(--ink); }
+  .video::before { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(26,26,24,.9), rgba(26,26,24,0) 60%); }
+  .video > * { position: relative; }
+  .video .tag { align-self: flex-start; margin-bottom: 8px; }
+  .video .title { font-weight: 700; line-height: 1.25; font-size: .98rem; }
+  .video .play {
+    position: absolute; top: 12px; right: 12px; width: 38px; height: 38px; border-radius: 50%;
+    background: var(--gold); color: var(--ink); display: grid; place-items: center; font-size: .9rem; border: 2px solid var(--ink);
+  }
+  .feed-status { color: var(--muted); font-size: .9rem; margin-top: 16px; }
+  .empty { grid-column: 1 / -1; padding: 30px; text-align: center; border: 2px dashed var(--ink); border-radius: 16px; color: var(--muted); }
+  .center { text-align: center; margin-top: 32px; }
+
+  /* ---------- Routes ---------- */
+  .route-panel {
+    background: var(--card); border: 2px solid var(--ink); border-radius: 18px;
+    box-shadow: 6px 6px 0 var(--ink); padding: 34px 30px;
+  }
+  .route-head { display: grid; grid-template-columns: 1.4fr 1fr; gap: 28px; margin-bottom: 32px; }
+  .route-head h3 { font-size: clamp(2.2rem, 4.5vw, 3rem); line-height: 1; margin-bottom: 10px; }
+  .route-head p { color: var(--muted); font-size: 1.02rem; }
+  .route-meta {
+    display: grid; gap: 12px; align-self: start;
+    background: var(--cream); border: 2px dashed var(--ink); border-radius: 14px; padding: 16px 18px;
+  }
+  .route-meta dt { font-size: 1rem; letter-spacing: .07em; color: var(--red); line-height: 1; }
+  .route-meta dd { font-size: .95rem; }
+  .stops { list-style: none; position: relative; }
+  .stops::before {
+    content: ""; position: absolute; left: 39px; top: 10px; bottom: 30px; width: 2px;
+    background: repeating-linear-gradient(var(--ink) 0 6px, transparent 6px 12px);
+  }
+  .stop-item { display: grid; grid-template-columns: 80px 1fr; gap: 20px; padding-bottom: 26px; }
+  .stop-item .time {
+    position: relative; z-index: 1; align-self: start; text-align: center;
+    font-size: 1.15rem; letter-spacing: .05em; padding: 5px 0 3px;
+    background: var(--gold); border: 2px solid var(--ink); border-radius: 99px;
+  }
+  .stop-item h4 { font-size: 1.5rem; line-height: 1.1; margin-bottom: 4px; }
+  .stop-item p { color: var(--muted); font-size: .98rem; }
+  .stop-item .tip { color: var(--green); font-size: 1.2rem; line-height: 1.35; margin-top: 6px; }
+  .map-link { display: inline-block; margin-top: 8px; font-size: 1.05rem; letter-spacing: .05em; color: var(--red); }
+  .map-link:hover { text-decoration: underline; }
+  .route-alt { padding: 14px 18px; background: var(--cream); border-radius: 12px; font-size: .96rem; }
+  .route-foot { margin-top: 24px; }
+
+  /* ---------- Map ---------- */
+  .map-box { border: 2px solid var(--ink); box-shadow: 6px 6px 0 var(--ink); border-radius: 18px; overflow: hidden; background: var(--card); }
+  .map-box iframe { width: 100%; height: 440px; border: 0; display: block; }
+  .map-cta {
+    display: flex; flex-wrap: wrap; gap: 14px; justify-content: space-between; align-items: center;
+    padding: 18px 22px; background: var(--ink); color: var(--cream);
+  }
+  .map-cta .cta { background: var(--gold); color: var(--ink); border-color: var(--gold); }
+
+  /* ---------- Steps ---------- */
+  .step { display: flex; gap: 20px; align-items: flex-start; margin-bottom: 26px; }
+  .step:last-child { margin-bottom: 0; }
+  .num {
+    flex: 0 0 52px; height: 52px; border-radius: 50%; display: grid; place-items: center;
+    background: var(--gold); border: 2px solid var(--ink); font-size: 1.7rem; padding-top: 3px;
+  }
+  .step h4 { font-size: 1.5rem; line-height: 1.1; margin-bottom: 4px; }
+  .step p { color: var(--muted); font-size: .98rem; }
+
+  /* ---------- Forms ---------- */
+  form.inline { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+  input[type="email"] {
+    flex: 1; min-width: 200px; padding: 13px 18px; border-radius: 99px;
+    border: 2px solid var(--ink); font: inherit; background: #fff;
+  }
+  .small { font-size: .88rem; margin-top: 10px; opacity: .85; }
+  .small a { text-decoration: underline; }
+  .panel-gold { background: var(--gold); }
+  .panel-gold p { color: var(--ink); }
+  #contact .card h3 { font-size: 2.1rem; }
+
+  /* ---------- Follow ---------- */
+  .follow { text-align: center; }
+  .follow .links { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin-top: 22px; }
+  .pill {
+    font-size: 1.25rem; letter-spacing: .06em; padding: 12px 26px 10px; border-radius: 99px;
+    border: 2px solid var(--ink); background: var(--card); box-shadow: 4px 4px 0 var(--ink);
+  }
+  .pill:hover { background: var(--gold); }
+  .sign { display: block; margin-top: 44px; font-size: 2.4rem; }
+
+  /* ---------- FAQ ---------- */
+  .faq { max-width: 780px; }
+  details { background: var(--card); border: 2px solid var(--ink); border-radius: 14px; padding: 16px 20px; margin-bottom: 12px; }
+  summary { font-size: 1.35rem; letter-spacing: .04em; cursor: pointer; list-style: none; display: flex; justify-content: space-between; gap: 12px; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: "+"; color: var(--red); font-family: Arial, sans-serif; font-weight: 800; font-size: 1.2rem; line-height: 1.2; }
+  details[open] summary::after { content: "–"; }
+  details p { margin-top: 10px; color: var(--muted); font-size: .98rem; }
+  details a { text-decoration: underline; }
+
+  /* ---------- Footer ---------- */
+  footer {
+    background: var(--ink); color: var(--cream); padding: 34px 6vw;
+    display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 18px; font-size: .95rem;
+  }
+  .foot-brand { display: flex; align-items: center; gap: 14px; }
+  .foot-brand img { width: 60px; height: 60px; object-fit: contain; }
+  footer a:hover { color: var(--gold); }
+
+  /* ---------- Cookie ---------- */
+  .cookie {
+    position: fixed; left: 16px; right: 16px; bottom: 16px; max-width: 520px; z-index: 30;
+    background: var(--ink); color: var(--cream); border: 2px solid var(--gold); border-radius: 14px;
+    padding: 16px 18px; display: none; gap: 14px; align-items: center; flex-wrap: wrap; font-size: .92rem;
+  }
+  .cookie.show { display: flex; }
+  .cookie a { color: var(--gold); text-decoration: underline; }
+  .cookie .cta { padding: 8px 18px 6px; background: var(--gold); color: var(--ink); border-color: var(--gold); }
+
+  /* ---------- Mobile ---------- */
+  @media (max-width: 760px) {
+    .menu-btn { display: block; }
+    .brand img { width: 40px; height: 40px; }
+    .brand-name { font-size: 1.45rem; }
+    .nav-links {
+      display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column;
+      align-items: flex-start; background: var(--ink); padding: 18px 6vw 24px; gap: 16px;
+    }
+    .nav-links.open { display: flex; }
+    .hero { grid-template-columns: 1fr; padding: 48px 6vw 56px; gap: 28px; }
+    .hero-logo { order: -1; justify-self: start; max-width: 170px; box-shadow: 6px 6px 0 var(--ink); }
+    .card { box-shadow: 4px 4px 0 var(--ink); }
+    .about { grid-template-columns: 1fr; gap: 28px; }
+    .about-photo { max-width: 240px; margin: 0 auto; }
+    .route-panel { padding: 24px 18px; box-shadow: 4px 4px 0 var(--ink); }
+    .route-head { grid-template-columns: 1fr; gap: 18px; }
+    .stop-item { grid-template-columns: 64px 1fr; gap: 14px; }
+    .stops::before { left: 31px; }
+    .stop-item .time { font-size: 1rem; }
+    .map-box iframe { height: 360px; }
+  }
+
+  /* ===== TIPS — CI only: :root colours, CI fonts, 2px ink border + hard ink shadow ===== */
+  #tips { padding-top: 56px; }
+  .tips-head { margin-bottom: 40px; }
+  .tips-kicker { font-family: var(--font-display); font-size: 1.1rem; letter-spacing: .18em; text-transform: uppercase; color: var(--red); margin-bottom: 10px; }
+  #tips .tips-title { font-size: clamp(3rem, 7vw, 5.2rem); line-height: .95; margin-bottom: 14px; }
+  #tips .tips-title em { font-family: var(--font-accent); color: var(--ink); }
+  #tips .tips-sub { font-family: var(--font-body); font-size: 1.15rem; color: var(--muted); max-width: 640px; }
+  .tip-topic { margin-bottom: 44px; padding-bottom: 40px; border-bottom: 2px solid var(--ink); }
+  .tip-topic:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+  .tip-topic-head { display: flex; align-items: center; gap: 16px; margin-bottom: 20px; }
+  .tip-num { font-family: var(--font-display); font-size: 1.4rem; line-height: 1; color: var(--ink); background: var(--gold); border: 2px solid var(--ink); border-radius: 8px; padding: 6px 10px 2px; box-shadow: 3px 3px 0 var(--ink); }
+  .tip-topic-title { font-family: var(--font-display); font-size: clamp(1.9rem, 4vw, 2.8rem); line-height: 1; letter-spacing: .02em; color: var(--ink); margin: 0; }
+  .tip-topic-sub { font-family: var(--font-body); margin: 6px 0 0; color: var(--muted); font-size: 1rem; }
+  .tip-count { margin-left: auto; font-family: var(--font-body); font-weight: 700; font-size: .95rem; white-space: nowrap; background: var(--gold); color: var(--ink); padding: 6px 12px; border-radius: 99px; border: 2px solid var(--ink); box-shadow: 3px 3px 0 var(--ink); }
+  @media (max-width: 600px) { .tip-count { display: none; } .tip-topic-head { gap: 10px; } }
+  .video-thumb { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0; }
+
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <a href="#top" class="brand" aria-label="Thailand Has It, back to top">
+    <img src="logo.png" alt="" width="46" height="46">
+    <span class="brand-name">Thailand Has It</span>
+  </a>
+  <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+  <div class="nav-links" id="navLinks">
+    <a href="#about">About</a>
+    <a href="#videos">Videos</a>
+    <a href="#routes">Routes</a>
+    <a href="#tips">Tips</a>
+    <a href="#map">Map</a>
+    <a href="#why">Why go beyond</a>
+    <a href="#contact" class="nav-cta">Contact</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div>
+    <span class="eyebrow">Bangkok, Chiang Mai & Lamphun · Real Thailand</span>
+    <h1>Thailand has <em>it.</em></h1>
+    <p>Hi everyone! We are a local Thai couple from Bangkok, Chiang Mai, and Lamphun. We're here to make your experience in Thailand truly unforgettable through the eyes of locals.</p>
+    <div class="ctas">
+      <a class="cta" href="#videos">Watch the latest reels</a>
+      <a class="cta ghost" href="#routes">See our local routes</a>
+    </div>
+  </div>
+  <img class="hero-logo" src="logo.png" alt="Thailand Has It logo">
+</header>
+
+<main>
+
+<!-- ============ ABOUT ============ -->
+<section id="about">
+  <div class="about">
+    <img class="about-photo" src="gent-fahsai.jpg" alt="Gent and Fahsai in front of Wat Arun, Bangkok">
+    <div>
+      <h2 class="section-title">Hi, we're <em>Gent & Fahsai.</em></h2>
+      <p class="section-sub">We make short videos about the parts of Thailand that don't make the usual travel lists. Think hidden markets that open before the city wakes up, neighborhood noodle shops nobody mentions, and everyday habits you'll never find in a guidebook.</p>
+      <p class="section-sub">No ads, no generic rankings. Just us showing you around like friends would.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PILLARS ============ -->
+<section id="pillars" style="padding-top:0">
+  <h2 class="section-title">What we <em>cover</em></h2>
+  <p class="section-sub">Four themes, all with the same goal: making you say "wait, Thailand has THIS?"</p>
+  <div class="grid">
+    <button class="card" data-go="transport">
+      <span class="tag t-ink">01</span>
+      <h3>Getting around</h3>
+      <p>How to actually get around — buses, boats, tuk-tuks and local rides.</p>
+      <span class="more">Watch →</span>
+    </button>
+    <button class="card" data-go="food">
+      <span class="tag t-green">02</span>
+      <h3>Everyday food</h3>
+      <p>How locals actually eat, what to order, and what surprises foreigners.</p>
+      <span class="more">Watch →</span>
+    </button>
+    <button class="card" data-go="experience">
+      <span class="tag t-gold">03</span>
+      <h3>Experiences</h3>
+      <p>Trips, spots and activities — the days out we actually do.</p>
+      <span class="more">Watch →</span>
+    </button>
+    <button class="card" data-go="meme">
+      <span class="tag t-red">04</span>
+      <h3>Thai memes</h3>
+      <p>Language jokes, memes, and the small Thai moments that make you laugh.</p>
+      <span class="more">Watch →</span>
+    </button>
+  </div>
+</section>
+
+<!-- ============ VIDEOS (Instagram feed) ============ -->
+<section id="videos" class="white">
+  <h2 class="section-title">Latest <em>videos</em></h2>
+  <p class="section-sub">5 per topic, hand-picked — the stuff we wish someone told us first.</p>
+  <div class="chips" id="videoChips">
+    <button class="chip active" data-filter="all">All (9)</button>
+    <button class="chip" data-filter="transport">Getting Around</button>
+    <button class="chip" data-filter="food">Food</button>
+    <button class="chip" data-filter="experience">Experiences</button>
+    <button class="chip" data-filter="meme">Memes</button>
+  </div>
+  <div class="videos" id="videoGrid" aria-live="polite"></div>
+  <p class="feed-status" id="feedStatus"></p>
+  <div class="center">
+    <a class="cta" href="https://www.instagram.com/thailand.has.it/" target="_blank" rel="noopener">See all on Instagram</a>
+  </div>
+</section>
+
+<!-- ============ ROUTES / ITINERARIES ============ -->
+<section id="routes">
+  <h2 class="section-title">Local <em>routes</em></h2>
+  <p class="section-sub">One-day plans the way we'd actually spend the day. Pick a zone.</p>
+  <div class="chips" id="routeTabs"></div>
+  <div class="route-panel" id="routePanel"></div>
+</section>
+
+<!-- ============ TIPS ============ -->
+<section id="tips" class="tips white">
+  <div class="tips-head">
+    <p class="tips-kicker">Before you land</p>
+    <h2 class="section-title tips-title">Stuff we'd tell a friend <em>before they land</em></h2>
+    <p class="section-sub tips-sub">5 per topic, hand-picked — the stuff we wish someone told us first.</p>
+  </div>
+  <div class="tip-topic">
+    <div class="tip-topic-head"><span class="tip-num">01</span><div><h3 class="tip-topic-title">Getting Around</h3><p class="tip-topic-sub">Transportation &amp; local rides</p></div><span class="tip-count">5 guides</span></div>
+    <div class="tip-slider" id="transportSlider"></div>
+  </div>
+  <div class="tip-topic">
+    <div class="tip-topic-head"><span class="tip-num">02</span><div><h3 class="tip-topic-title">Food</h3><p class="tip-topic-sub">Food, ordering &amp; local eats</p></div><span class="tip-count">5 guides</span></div>
+    <div class="tip-slider" id="foodSlider"></div>
+  </div>
+  <div class="tip-topic">
+    <div class="tip-topic-head"><span class="tip-num">03</span><div><h3 class="tip-topic-title">Experiences</h3><p class="tip-topic-sub">Trips, spots &amp; activities</p></div><span class="tip-count">5 guides</span></div>
+    <div class="tip-slider" id="expSlider"></div>
+  </div>
+  <div class="tip-topic">
+    <div class="tip-topic-head"><span class="tip-num">04</span><div><h3 class="tip-topic-title">Culture &amp; Humor</h3><p class="tip-topic-sub">Jokes, language &amp; culture</p></div><span class="tip-count">5 guides</span></div>
+    <div class="tip-slider" id="memeSlider"></div>
+  </div>
+</section>
+
+<!-- ============ MAP ============ -->
+<section id="map">
+  <h2 class="section-title">A few spots <em>to start with</em></h2>
+  <p class="section-sub">Check out our custom map featuring all the places from our videos.</p>
+  <div class="card" style="text-align: center; padding: 40px 24px;">
+    <h3>Open our Custom Google Map</h3>
+    <p style="margin: 12px 0 24px; color: var(--muted);">Explore all pinned locations from our videos directly on your phone or computer.</p>
+    <a class="cta" href="https://maps.app.goo.gl/b8Lapx1b56Sipt5n9" target="_blank" rel="noopener">Open Map in Google Maps →</a>
+  </div>
+</section>
+
+<!-- ============ WHY GO BEYOND ============ -->
+<section id="why" class="white">
+  <h2 class="section-title">Why <em>go beyond</em> the usual spots?</h2>
+  <p class="section-sub" style="margin-bottom:30px">Thailand has more to offer than the same few places. Spreading visitors out is better for the neighborhoods and for you.</p>
+  <div class="step">
+    <div class="num">1</div>
+    <div><h4>Go where locals go</h4><p>Smaller places often have better food and a more real atmosphere.</p></div>
+  </div>
+  <div class="step">
+    <div class="num">2</div>
+    <div><h4>Watch before you go</h4><p>Every spot is shown on video first, so you know what to expect.</p></div>
+  </div>
+  <div class="step">
+    <div class="num">3</div>
+    <div><h4>Take a piece of it home</h4><p>Guides and maps for the places we cover, so you can follow the same route.</p></div>
+  </div>
+</section>
+
+<!-- ============ NEWSLETTER + CONTACT ============ -->
+<section id="contact">
+  <div class="grid">
+    <div class="card panel-gold">
+      <h3>Spots before they hit the feed</h3>
+      <p>New places, trip ideas, and local updates. Not too often, we promise.</p>
+      <form class="inline" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <input type="hidden" name="list" value="newsletter">
+        <input type="email" name="email" placeholder="***@*****.***" required aria-label="Email">
+        <button class="cta" type="submit">Sign me up</button>
+      </form>
+      <p class="small">Unsubscribe anytime. See the <a href="privacy.html">Privacy Policy</a>.</p>
+    </div>
+    <div class="card">
+      <h3>Work with us</h3>
+      <p>Local business, brand, or tourism project that fits the channel? Let's talk.</p>
+      <p style="margin-top:20px">
+        <a class="cta" href="mailto:*****@*************.***?subject=Collab%20with%20Thailand%20Has%20It">Email us</a>
+      </p>
+      <p class="small">We only work with places we'd actually recommend to a friend.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section id="faq" class="white">
+  <div class="faq">
+    <h2 class="section-title">Questions <em>people ask</em></h2>
+    <p class="section-sub">Can't find yours? Email us or DM on Instagram.</p>
+    <details>
+      <summary>Are the routes on this page free?</summary>
+      <p>Yes, all local routes and guides on this site are completely free to use!</p>
+    </details>
+    <details>
+      <summary>How do I use the map on my phone?</summary>
+      <p>Click "Open in Maps" on any stop to open it directly in Google Maps on your phone.</p>
+    </details>
+    <details>
+      <summary>How do I contact you?</summary>
+      <p>Email <a href="mailto:*****@*************.***">*****@*************.***</a> or DM us on Instagram.</p>
+    </details>
+  </div>
+</section>
+
+<!-- ============ FOLLOW ============ -->
+<section id="follow" class="follow">
+  <h2 class="section-title">Come <em>hang out</em></h2>
+  <p class="section-sub" style="margin:0 auto">New videos every week. Follow along for the next spot.</p>
+  <div class="links">
+    <a class="pill" href="https://www.instagram.com/thailand.has.it/" target="_blank" rel="noopener">Instagram</a>
+    <a class="pill" href="https://***.******.***/@********.***.**" target="_blank" rel="noopener">TikTok</a>
+  </div>
+  <p class="sign">Thailand has it.</p>
+</section>
+
+</main>
+
+<footer>
+  <div class="foot-brand">
+    <img src="logo.png" alt="Thailand Has It logo" width="60" height="60">
+    <div>© <span id="year"></span> Thailand Has It · Made in Bangkok & the North</div>
+  </div>
+  <div>
+    <a href="https://www.instagram.com/thailand.has.it/" target="_blank" rel="noopener">Instagram</a> ·
+    <a href="https://***.******.***/@********.***.**" target="_blank" rel="noopener">TikTok</a> ·
+    <a href="#contact">Contact</a> ·
+    <a href="privacy.html">Privacy</a> ·
+    <a href="terms.html">Terms</a>
+  </div>
+</footer>
+
+<div class="cookie" id="cookie" role="dialog" aria-label="Cookie notice">
+  <span style="flex:1">This site uses embedded maps and Instagram content that may set cookies. <a href="privacy.html">Learn more</a></span>
+  <button class="cta" id="cookieOk">Got it</button>
+</div>
+
+<script>
+/* =========================================================
+   1) INSTAGRAM FEED & CURATED REELS BY CATEGORY
+   ========================================================= */
+const IG_FEED_URL = "https://feeds.behold.so/Gr8yXg9W3lpe4Mvw2YzT";
+const ONLY_VIDEOS = true;
+const MAX_VIDEOS  = 9;
+
+/* รายการคลิปทั้งหมดที่คุณระบุ แยกตามหมวดหมู่ */
+const CURATED_VIDEOS = [
+  { title: "Boonlert Egg Noodles", category: "food", url: "https://www.instagram.com/reel/DgXRnTUBEUK/", thumb: "https://scontent.cdninstagram.com/v/t51.82787-15/937204502_923930337377907_320058470854532280_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=qld8uHbukv4Q7kNvwEF3dIP&_nc_oc=AdoMCat9plX45T9CCMVa0PIbPvAiCp9dkYsgOu5PfgCjcQxodUh6BiZRColilpHl2bUKBsU_xcQAqNa1DiWkfwQf&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=1utA3xArXD1NNFz8AxejHg&_nc_ct=RQosPBUKFQwAAAA&oh=00_AQUc5ggd1LHjwiW4TbWBjnjCUh3Z3O9Lu8H4L1EffgYJwg&oe=6B14059D", short: "DgXRnTUBEUK" },
+  { title: "Chiang Mai Tram EV Bus", category: "transport", url: "https://www.instagram.com/reel/DgR68f9hILA/", thumb: "https://scontent.cdninstagram.com/v/t51.82787-15/932494321_1130603056625648_7174950760263342496_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=2oThzFzBZ0YQ7kNvwFGTN7T&_nc_oc=Adpia4wtZhFQomaXy8Qy7Ed0UsdEaUHq7uU8c1-AfkD49C4-OIcp5zmzHSX0McCfRCOuuzF0AfIw6EpkNuedgKFK&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=1utA3xArXD1NNFz8AxejHg&_nc_ct=RQosPBUKFQwAAAA&oh=00_AQVYvAsAl51YSUIMgviU9DpwdogCfUDIgRM7Bh_okSu1VA&oe=6B13FCB1", short: "DgR68f9hILA" },
+  { title: "6PM National Anthem Skit", category: "meme", url: "https://www.instagram.com/reel/DgMutHmBz4k/", thumb: "https://scontent.cdninstagram.com/v/t51.71878-15/930280012_1157844826827265_3607560798208508974_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=cq0F_M32to0Q7kNvwEhQX0I&_nc_oc=AdoQZH66y35HGaHVuSFHOdmq3z7ukxUQgI_wNrFyTYlN7G-Z2s716m6OY9yEodzWmFBIbMDF688LQ5RAbktqQ4UK&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=1utA3xArXD1NNFz8AxejHg&_nc_ct=RQosPBUKFQoAAAA&oh=00_AQVyPfS6DkUPdMhdlxbWt7aiikzIh0XdjjVCj_LhC1DITg&oe=6B13F6D6", short: "DgMutHmBz4k" },
+  { title: "Loy Krathong in Chiang Rai", category: "experience", url: "https://www.instagram.com/reel/DgFeb97hnMu/", thumb: "https://scontent.cdninstagram.com/v/t51.82787-15/902825707_18130227790973331_9127203288160260966_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=mnZpuz6CbfIQ7kNvwEedtUm&_nc_oc=Ado8JkFf2FRQwT_LidA1GLB4HIkTIskAL59c9RVuj3skewUQn6sod9G3Rn_e4BZ7JgdC8BU0d_kdsNcbqi0n70s9&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=1utA3xArXD1NNFz8AxejHg&_nc_ct=RQosPBUKFQ4AAAA&oh=00_AQUGoKvS5hHpRxdr--1lbLNlqtTO3jaAoPSahnPxhVAk4w&oe=6B13F9F3", short: "DgFeb97hnMu" },
+  { title: "Tongue Twisters at Outdoor Bar", category: "meme", url: "https://www.instagram.com/reel/DgCqLZfhTqY/", thumb: "https://scontent.cdninstagram.com/v/t51.71878-15/903005766_1175502295013472_6139439620403967042_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=mlDAZCozbEsQ7kNvwGDEv3m&_nc_oc=Adqm71FWBWtD6R7MTL_W22khckVd8wwjzfHdZ1RHia4ynAWxWdrY4WNj4_ZZS68Xc13ioaNH76P-2Ic-fcBcjI-a&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=1utA3xArXD1NNFz8AxejHg&_nc_ct=RQosPBUKFQ4AAAA&oh=00_AQV8V5O_kM8al9_uWO1JiRGz9cGLQlp956K6n6xtsZbewA&oe=6B140B97", short: "DgCqLZfhTqY" },
+  { title: "Lung Jai Kai Ping", category: "food", url: "https://www.instagram.com/reel/Df9bdC9hqoz/", thumb: "https://scontent.cdninstagram.com/v/t51.82787-15/902825833_29117186561282408_5759532237681405175_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=QIu5WHWKX-0Q7kNvwFKeItK&_nc_oc=AdrJkpfgzkHCrnkd2fUaq9we372zaYRTyRDIsyqzgMJiQNZCNrzZK_rK7R20abIHZ1yL4rjsfPf-uXGISPNInMvM&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=1utA3xArXD1NNFz8AxejHg&_nc_ct=RQosPBUKFQwAAAA&oh=00_AQVM1Zm5fBKjgugpZnuvQqsoLM9aSFmj4J-iVE_dLa4I2w&oe=6B13EE03", short: "Df9bdC9hqoz" },
+  { title: "Gold Panning in Bang Saphan", category: "experience", url: "https://www.instagram.com/reel/Df4V0_nTenX/", thumb: "https://scontent.cdninstagram.com/v/t51.82787-15/911069235_18129642436973331_2217501488544639443_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=KrEIXq_SEMgQ7kNvwFNgeor&_nc_oc=Adrn3_hxi8QCDChOcbLhgx7nJ1BV8yAyfHVe5RvXGrZ43SjDDKuadwCR3uCISEYifb0QY3NooCDbrHFpDwf85FLr&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=1utA3xArXD1NNFz8AxejHg&_nc_ct=RQosPBUKFQwAAAA&oh=00_AQX_WXb84od7pJkWl1x--pLhaEZQRwmM5a01zudojoCHOw&oe=6B13FFFB", short: "Df4V0_nTenX" },
+  { title: "Lamphun Free Electric Bus", category: "transport", url: "https://www.instagram.com/reel/DfzDsymTC1T/", thumb: "https://scontent.cdninstagram.com/v/t51.82787-15/914679717_18129206521973331_8118263480741670230_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=3ozBgLW1prEQ7kNvwF8zt7B&_nc_oc=AdqcHd-J8Tht3gzySHYwpDZr5vHk2DZnitqcykCu4yZPEBcAcd2vXcUTVl1sVhakjMby8nfJKUtC3PtrX3-fUYYy&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=1utA3xArXD1NNFz8AxejHg&_nc_ct=RQosPBUKFQwAAAA&oh=00_AQX9He2WBxSwwNpLSiDXVEgxoR11eXPEbGzmeft_IWE14Q&oe=6B14022F", short: "DfzDsymTC1T" },
+  { title: "Thai School vs Party Dance", category: "meme", url: "https://www.instagram.com/reel/Dfrb5E4zItu/", thumb: "https://scontent.cdninstagram.com/v/t51.71878-15/905300735_1435384154864156_6612545364795818691_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=9yP-3HeBZbIQ7kNvwF4D8Ke&_nc_oc=Adp39v0Xc2V3I-u-zGYjCgIAfd4XLjPMX7PYd4juA2HPkWeKGc4UJyo558LgxsA8aESLPzGaE_2SyRgb7phAluxk&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=1utA3xArXD1NNFz8AxejHg&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQWZS8xqz6CeoWX31OFLxk3a3cTsBkBSllzhQ7wm0AsrWQ&oe=6B1402D2", short: "Dfrb5E4zItu" }
+];
+
+/* Tips: 5 per topic */
+const TIPS_VIDEOS = [
+  { title: "Chiang Mai Tram EV Bus", category: "transport", url: "https://www.instagram.com/reel/DgR68f9hILA/", thumb: "https://scontent.cdninstagram.com/v/t51.82787-15/932494321_1130603056625648_7174950760263342496_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=2oThzFzBZ0YQ7kNvwFGTN7T&_nc_oc=Adpia4wtZhFQomaXy8Qy7Ed0UsdEaUHq7uU8c1-AfkD49C4-OIcp5zmzHSX0McCfRCOuuzF0AfIw6EpkNuedgKFK&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=1utA3xArXD1NNFz8AxejHg&_nc_ct=RQosPBUKFQwAAAA&oh=00_AQVYvAsAl51YSUIMgviU9DpwdogCfUDIgRM7Bh_okSu1VA&oe=6B13FCB1", short: "DgR68f9hILA" },
+  { title: "Lamphun Free Electric Bus", category: "transport", url: "https://www.instagram.com/reel/DfzDsymTC1T/", thumb: "https://scontent.cdninstagram.com/v/t51.82787-15/914679717_18129206521973331_8118263480741670230_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=3ozBgLW1prEQ7kNvwF8zt7B&_nc_oc=AdqcHd-J8Tht3gzySHYwpDZr5vHk2DZnitqcykCu4yZPEBcAcd2vXcUTVl1sVhakjMby8nfJKUtC3PtrX3-fUYYy&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=1utA3xArXD1NNFz8AxejHg&_nc_ct=RQosPBUKFQwAAAA&oh=00_AQX9He2WBxSwwNpLSiDXVEgxoR11eXPEbGzmeft_IWE14Q&oe=6B14022F", short: "DfzDsymTC1T" },
+  { title: "Chao Phraya River Boats", category: "transport", url: "https://www.instagram.com/reel/DfjpjFlTlws/", thumb: "https://scontent.cdninstagram.com/v/t51.82787-15/896928455_1701182611440367_3314675439618078536_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=1j3oAATxdckQ7kNvwE6MtO9&_nc_oc=AdqwyP4PnweLuJq6olXSiPuWTsc5gyYGEJm6vEzZvqLttVjMUZ6iUjy27X-rKI-zkHiXbcuwLDkjFXT0zW-hFik6&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=1utA3xArXD1NNFz8AxejHg&_nc_ct=RQosPBUKFQwAAAA&oh=00_AQXiTCesP6TzCpW6GVH7EPxap3d7B5YVeHb-EpJ1A3Odkw&oe=6B1411B3", short: "DfjpjFlTlws" },
+  { title: "MuvMi Electric Tuk-Tuk", category: "transport", url: "https://www.instagram.com/reel/DeoWxyEzLfa/", thumb: "https://scontent.cdninstagram.com/v/t51.82787-15/849194278_18124188334973331_3787388883804731240_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=l0oXf7j2irEQ7kNvwG62Cl5&_nc_oc=Adpy-IUhjxm_VykrjtWT9kXacBxYyG4LpP7YJMsOo4JeXbu_8QaL264Tn3DMsbnhxmVJAC2Qzw2h52oUH7LFGXm2&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=1utA3xArXD1NNFz8AxejHg&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQWTVooTdbvg97RNB-6OkpH8FPNstgkpeZoGHZSWLZ43tg&oe=6B13FBE2", short: "DeoWxyEzLfa" },
+  { title: "Bangkok Local Bus", category: "transport", url: "https://www.instagram.com/reel/Db26pHPTsbe/", thumb: "https://scontent.cdninstagram.com/v/t51.82787-15/770976223_18113378851973331_7974851979430600823_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=109&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&amp;_nc_ohc=wsw4DhoSILYQ7kNvwGGvfKg&amp;_nc_oc=Adrn9nADKu-LhOSZfnyV_wlpRebe7dNGOC0UFZTOchesM8yd0wxhUJiIWz5IQ-5nnI7knIAANyHEy0eg-eYFTdq6&amp;_nc_ad=z-m&amp;_nc_cid=0&amp;_nc_zt=23&amp;_nc_ht=scontent.cdninstagram.com&amp;_nc_gid=i11WUiXyOHJB6htJLBQzIA&amp;_nc_ct=RQosPBUKFQQAAAA&amp;oh=00_AQWXdKvFC9quT7APlaaFCL9PBfaSOetf7eNX0u31mbn4cw&amp;oe=6B13F2E1", short: "Db26pHPTsbe" },
+  { title: "Boonlert Egg Noodles", category: "food", url: "https://www.instagram.com/reel/DgXRnTUBEUK/", thumb: "https://scontent.cdninstagram.com/v/t51.82787-15/937204502_923930337377907_320058470854532280_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=qld8uHbukv4Q7kNvwEF3dIP&_nc_oc=AdoMCat9plX45T9CCMVa0PIbPvAiCp9dkYsgOu5PfgCjcQxodUh6BiZRColilpHl2bUKBsU_xcQAqNa1DiWkfwQf&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=1utA3xArXD1NNFz8AxejHg&_nc_ct=RQosPBUKFQwAAAA&oh=00_AQUc5ggd1LHjwiW4TbWBjnjCUh3Z3O9Lu8H4L1EffgYJwg&oe=6B14059D", short: "DgXRnTUBEUK" },
+  { title: "Lung Jai Kai Ping", category: "food", url: "https://www.instagram.com/reel/Df9bdC9hqoz/", thumb: "https://scontent.cdninstagram.com/v/t51.82787-15/902825833_29117186561282408_5759532237681405175_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=QIu5WHWKX-0Q7kNvwFKeItK&_nc_oc=AdrJkpfgzkHCrnkd2fUaq9we372zaYRTyRDIsyqzgMJiQNZCNrzZK_rK7R20abIHZ1yL4rjsfPf-uXGISPNInMvM&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=1utA3xArXD1NNFz8AxejHg&_nc_ct=RQosPBUKFQwAAAA&oh=00_AQVM1Zm5fBKjgugpZnuvQqsoLM9aSFmj4J-iVE_dLa4I2w&oe=6B13EE03", short: "Df9bdC9hqoz" },
+  { title: "ChaTraMue McFlurry", category: "food", url: "https://www.instagram.com/reel/DfcNpBoTpyH/", thumb: "https://scontent.cdninstagram.com/v/t51.82787-15/888206674_1705452187611410_7131697975348349547_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=VQBJn-8S8YUQ7kNvwFkDs7v&_nc_oc=Ado0kM20049OSwhrr10qPvU3aAmV5-3eidbukMLKv4u-bAsJIUxO1nGooe9riy03nV2O6N1LClFXdr9c6tmCNn-i&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=1utA3xArXD1NNFz8AxejHg&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQWzcaPwqZRMd2bCWRIeWmTeCATTn4Rb7Cn5SxSvS13Lbg&oe=6B140177", short: "DfcNpBoTpyH" },
+  { title: "Deep-Fried Pineapple Rings", category: "food", url: "https://www.instagram.com/reel/DfW4LHvT4YL/", thumb: "https://scontent.cdninstagram.com/v/t51.82787-15/885152511_1429810958749808_5534016708838581280_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=fIC8YMLKbUkQ7kNvwG_g85M&_nc_oc=AdqjX-cUzwadoBWjsnQIsmjDd1CAWEa8KlgkTEbWlt37V0nUeSxF7ge5JYQOyMG6E6T52wQbCWXEeTak3hkvSkps&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=1utA3xArXD1NNFz8AxejHg&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQU-renVSfsbQBnw9ZnSVr-R0Uv5LDT0gxXpxPVn3zXvHA&oe=6B140CED", short: "DfW4LHvT4YL" },
+  { title: "Thai Main Dishes Tier List", category: "food", url: "https://www.instagram.com/reel/DfRm6g5Tm9h/", thumb: "https://scontent.cdninstagram.com/v/t51.71878-15/886042849_1661825742211959_7638740044830102657_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=PewLAYucSKgQ7kNvwFUXq-t&_nc_oc=AdqVxEWio8DyIghQObzBS5vDg22T5RDrtGSUkPOAHfEnKrO7v9Gl7IcgNGQzSBRNEkQafdMyAj_7SfSM5T9D1n1L&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=1utA3xArXD1NNFz8AxejHg&_nc_ct=RQosPBUKFQgAAAA&oh=00_AQW44b2GCx0c1sCLYnZMobLUuioKq4puPc29Z9a53SENPQ&oe=6B1403FA", short: "DfRm6g5Tm9h" },
+  { title: "Loy Krathong in Chiang Rai", category: "experience", url: "https://www.instagram.com/reel/DgFeb97hnMu/", thumb: "https://scontent.cdninstagram.com/v/t51.82787-15/902825707_18130227790973331_9127203288160260966_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=mnZpuz6CbfIQ7kNvwEedtUm&_nc_oc=Ado8JkFf2FRQwT_LidA1GLB4HIkTIskAL59c9RVuj3skewUQn6sod9G3Rn_e4BZ7JgdC8BU0d_kdsNcbqi0n70s9&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=1utA3xArXD1NNFz8AxejHg&_nc_ct=RQosPBUKFQ4AAAA&oh=00_AQUGoKvS5hHpRxdr--1lbLNlqtTO3jaAoPSahnPxhVAk4w&oe=6B13F9F3", short: "DgFeb97hnMu" },
+  { title: "Gold Panning in Bang Saphan", category: "experience", url: "https://www.instagram.com/reel/Df4V0_nTenX/", thumb: "https://scontent.cdninstagram.com/v/t51.82787-15/911069235_18129642436973331_2217501488544639443_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=KrEIXq_SEMgQ7kNvwFNgeor&_nc_oc=Adrn3_hxi8QCDChOcbLhgx7nJ1BV8yAyfHVe5RvXGrZ43SjDDKuadwCR3uCISEYifb0QY3NooCDbrHFpDwf85FLr&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=1utA3xArXD1NNFz8AxejHg&_nc_ct=RQosPBUKFQwAAAA&oh=00_AQX_WXb84od7pJkWl1x--pLhaEZQRwmM5a01zudojoCHOw&oe=6B13FFFB", short: "Df4V0_nTenX" },
+  { title: "Authentic Bangkok Carousel", category: "experience", url: "https://www.instagram.com/p/DfKMfGlmNkg/", thumb: "https://scontent.cdninstagram.com/v/t51.82787-15/880189995_18126552289973331_3035234137619834537_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=BxVq4UvxqX8Q7kNvwFDjz-C&_nc_oc=AdpLhS29n77SajzpVs3E_FUUyE7l3BZQK5ngJaKB9eslAkbQCRovjdGUDDct12vdVzqtmd-Vy0PXs14zCE1CZC1D&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=7IInQV3dTmFaeu7NrIV0AA&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQX58OOBzcAGeyn_rIQk3-bAzHlYkjDmudbaLnnhSNl3SQ&oe=6B141C8F", short: "DfKMfGlmNkg" },
+  { title: "Old Town Bangkok Night Guide", category: "experience", url: "https://www.instagram.com/reel/DfErvxxzg4T/", thumb: "https://scontent.cdninstagram.com/v/t51.82787-15/862468850_1056119720787974_3510095557695670351_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=-MiYKgttPtIQ7kNvwF_eqmH&_nc_oc=AdrmzX4Nn-HpDsMDxFbps5_WCIcUCcz0jCa1rdJqvF6FF90TFDdKowfi9jp2LPw-WQiUrYMfbXdJrnnixpUNyTuM&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=1utA3xArXD1NNFz8AxejHg&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQXmuUCQV-tuzXAITvvHH6dK602-cgH-VwCoZTH4EOA0Og&oe=6B141E7D", short: "DfErvxxzg4T" },
+  { title: "Chumphon Multi-Day Trip", category: "experience", url: "https://www.instagram.com/p/De_whYqklmR/", thumb: "https://scontent.cdninstagram.com/v/t51.82787-15/867022194_18638441056047951_382889791703206795_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=o8hm26JK7yoQ7kNvwHM7jpU&_nc_oc=AdrNgwNlta0473OENJdkZzr_2NHSyUu-C0m3oLxWjGBwbR8KYaAEXJEL49HsVgBnsFBj0rVynSON7SY3IGVssG34&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=7IInQV3dTmFaeu7NrIV0AA&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQU5Zcug16qMUYqGKz6PlGZwLb1vUl82SuYiDscjwFpn-w&oe=6B14185E", short: "De_whYqklmR" },
+  { title: "6PM National Anthem Skit", category: "meme", url: "https://www.instagram.com/reel/DgMutHmBz4k/", thumb: "https://scontent.cdninstagram.com/v/t51.71878-15/930280012_1157844826827265_3607560798208508974_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=cq0F_M32to0Q7kNvwEhQX0I&_nc_oc=AdoQZH66y35HGaHVuSFHOdmq3z7ukxUQgI_wNrFyTYlN7G-Z2s716m6OY9yEodzWmFBIbMDF688LQ5RAbktqQ4UK&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=1utA3xArXD1NNFz8AxejHg&_nc_ct=RQosPBUKFQoAAAA&oh=00_AQVyPfS6DkUPdMhdlxbWt7aiikzIh0XdjjVCj_LhC1DITg&oe=6B13F6D6", short: "DgMutHmBz4k" },
+  { title: "Tongue Twisters at Outdoor Bar", category: "meme", url: "https://www.instagram.com/reel/DgCqLZfhTqY/", thumb: "https://scontent.cdninstagram.com/v/t51.71878-15/903005766_1175502295013472_6139439620403967042_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=mlDAZCozbEsQ7kNvwGDEv3m&_nc_oc=Adqm71FWBWtD6R7MTL_W22khckVd8wwjzfHdZ1RHia4ynAWxWdrY4WNj4_ZZS68Xc13ioaNH76P-2Ic-fcBcjI-a&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=1utA3xArXD1NNFz8AxejHg&_nc_ct=RQosPBUKFQ4AAAA&oh=00_AQV8V5O_kM8al9_uWO1JiRGz9cGLQlp956K6n6xtsZbewA&oe=6B140B97", short: "DgCqLZfhTqY" },
+  { title: "Thai School vs Party Dance", category: "meme", url: "https://www.instagram.com/reel/Dfrb5E4zItu/", thumb: "https://scontent.cdninstagram.com/v/t51.71878-15/905300735_1435384154864156_6612545364795818691_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=9yP-3HeBZbIQ7kNvwF4D8Ke&_nc_oc=Adp39v0Xc2V3I-u-zGYjCgIAfd4XLjPMX7PYd4juA2HPkWeKGc4UJyo558LgxsA8aESLPzGaE_2SyRgb7phAluxk&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=1utA3xArXD1NNFz8AxejHg&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQWZS8xqz6CeoWX31OFLxk3a3cTsBkBSllzhQ7wm0AsrWQ&oe=6B1402D2", short: "Dfrb5E4zItu" },
+  { title: "Buy Me a Coffee Drone", category: "meme", url: "https://www.instagram.com/p/DfW56wiT1XY/", thumb: "https://scontent.cdninstagram.com/v/t51.82787-15/885278754_18127342651973331_4369015712104430906_n.webp?stp=dst-jpg_e35_tt6&_nc_cat=107&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=8e1tI_cD_qcQ7kNvwE-LHJ5&_nc_oc=AdoxLYdWq3kSjUhGdwW5c8sIw7WzY1wyS3AVcL3z56reMR0oe8ltljAd4kuzrz8ixCanbjOeURchhhI-2uY12Sff&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=7IInQV3dTmFaeu7NrIV0AA&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQWzfPLMmlJefg-4_hLW4qAvXE_wLKZt55gQMFEc1Gnopw&oe=6B14034E", short: "DfW56wiT1XY" },
+  { title: "4,548 Photos vs Moon Photo", category: "meme", url: "https://www.instagram.com/reel/DetcYDqz5U3/", thumb: "https://scontent.cdninstagram.com/v/t51.71878-15/855830783_2214981959073227_7308591663247909224_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=rmBefVQfl7UQ7kNvwFqp5Aq&_nc_oc=AdqqIP0NLoNP5EIzkW5MX5m3oQcr7YXqLag_u8076V4lcZ2gKfPltlDKe6akC7oN_90QfBVzkc_7a2PlsdVHxKsn&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=1utA3xArXD1NNFz8AxejHg&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQVgbQactL4ZRs3grfV2Lys_oqLd1Zwp0o0b2VD2NaXlJA&oe=6B141699", short: "DetcYDqz5U3" }
+];
+
+let allVideos = [];
+let currentFilter = "all";
+const videoGrid  = document.getElementById("videoGrid");
+const feedStatus = document.getElementById("feedStatus");
+const videoChips = document.querySelectorAll("#videoChips .chip");
+
+function makeTitle(caption) {
+  const firstLine = (caption || "").split("\n").find(l => l.trim()) || "";
+  const text = firstLine.replace(/#[^\s#]+/g, "").trim();
+  if (!text) return "Watch on Instagram";
+  return text.length > 50 ? text.slice(0, 47) + "…" : text;
+}
+
+function pickThumb(post) {
+  const s = post.sizes || {};
+  return (s.large && s.large.mediaUrl)
+      || (s.medium && s.medium.mediaUrl)
+      || post.thumbnailUrl
+      || (post.mediaType !== "VIDEO" ? post.mediaUrl : "")
+      || "";
+}
+
+async function loadInstagramData() {
+  const curatedByUrl = {};
+  CURATED_VIDEOS.forEach(c => curatedByUrl[c.url] = c);
+  TIPS_VIDEOS.forEach(c => { if (!curatedByUrl[c.url]) curatedByUrl[c.url] = c; });
+  let apiVideos = [];
+  try {
+    const res = await fetch(IG_FEED_URL);
+    if (!res.ok) throw new Error("HTTP " + res.status);
+    const data = await res.json();
+    let posts = Array.isArray(data) ? data : (data.posts || []);
+    posts = posts.filter(p => !p.visibility || p.visibility === "visible");
+    posts.sort((a, b) => new Date(b.timestamp || 0) - new Date(a.timestamp || 0));
+    apiVideos = posts.map(p => { const url = p.permalink || "https://www.instagram.com/thailand.has.it/"; const known = curatedByUrl[url]; return { title: known ? known.title : makeTitle(p.prunedCaption || p.caption), category: known ? known.category : "experience", thumb: pickThumb(p) || (known ? known.thumb : ""), url, short: known ? known.short : "" }; }).filter(v => v.thumb || v.url);
+  } catch (err) { console.warn("Instagram feed failed, using curated fallback:", err); }
+  if (apiVideos.length >= 9) {
+    const seen = new Set(); allVideos = [];
+    for (const v of apiVideos) { if (!seen.has(v.url)) { seen.add(v.url); allVideos.push(v); } if (allVideos.length >= MAX_VIDEOS) break; }
+    if (feedStatus) feedStatus.textContent = "Synced live from @thailand.has.it — " + new Date().toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });
+  } else {
+    allVideos = CURATED_VIDEOS.slice(0, MAX_VIDEOS).map(c => { const f = apiVideos.find(a => a.url === c.url); return { title: c.title, category: c.category, thumb: (f && f.thumb) || c.thumb || "", url: c.url, short: c.short }; });
+    if (feedStatus) feedStatus.textContent = "Showing saved latest 9 — live feed unavailable, will retry on refresh.";
+  }
+  window.__tipVideos = TIPS_VIDEOS;
+  renderVideos(currentFilter);
+  renderTipSliders();
+}
+
+function renderVideos(filter) {
+  currentFilter = filter;
+  videoGrid.innerHTML = "";
+  const list = allVideos
+    .filter(v => filter === "all" || v.category === filter)
+    .slice(0, MAX_VIDEOS);
+
+  if (!list.length) {
+    const empty = document.createElement("div");
+    empty.className = "empty";
+    empty.textContent = "No clips in this category yet.";
+    videoGrid.appendChild(empty);
+  }
+
+  list.forEach(v => {
+    const a = document.createElement("a");
+    a.className = "video";
+    a.href = v.url; a.target = "_blank"; a.rel = "noopener";
+    if (v.thumb) { a.style.backgroundImage = `url("${v.thumb}")`; const im=document.createElement("img"); im.className="video-thumb"; im.src=v.thumb; im.alt=v.title; im.loading="lazy"; im.onerror=()=>{ if(!im.dataset.tried){ im.dataset.tried="1"; im.src="https://www.instagram.com/reel/"+(v.short||"")+"/media/?size=l"; } else { im.remove(); } }; a.appendChild(im); }
+
+    const play = document.createElement("span");
+    play.className = "play"; play.setAttribute("aria-hidden", "true"); play.textContent = "▶";
+    a.appendChild(play);
+
+    const catLabel = document.createElement("span");
+    catLabel.className = "tag " + (v.category === "food" ? "t-green" : v.category === "transport" ? "t-ink" : v.category === "experience" ? "t-gold" : "t-red");
+    catLabel.textContent = v.category === "transport" ? "Getting Around" : v.category === "experience" ? "Experiences" : v.category === "food" ? "Food" : "Meme";
+    a.appendChild(catLabel);
+
+    const title = document.createElement("span");
+    title.className = "title";
+    title.textContent = v.title;
+    a.appendChild(title);
+
+    videoGrid.appendChild(a);
+  });
+
+  videoChips.forEach(c => c.classList.toggle("active", c.dataset.filter === filter));
+}
+
+function renderTipSliders() {
+  const populateSlider = (elementId, categoryKey) => {
+    const container = document.getElementById(elementId);
+    if (!container) return;
+    container.innerHTML = "";
+    const items = (window.__tipVideos || TIPS_VIDEOS || allVideos).filter(v => v.category === categoryKey);
+    items.forEach(v => {
+      const a = document.createElement("a");
+      a.className = "video";
+      a.href = v.url; a.target = "_blank"; a.rel = "noopener";
+      if (v.thumb) a.style.backgroundImage = `url("${v.thumb}")`;
+      const im = document.createElement("img");
+      im.className = "video-thumb"; im.src = v.thumb || ""; im.alt = v.title; im.loading = "lazy";
+      im.onerror = () => { if (!im.dataset.tried) { im.dataset.tried = "1"; im.src = "https://www.instagram.com/reel/" + (v.short || "") + "/media/?size=l"; } else { im.remove(); } };
+      a.appendChild(im);
+      const play = document.createElement("span");
+      play.className = "play"; play.setAttribute("aria-hidden", "true"); play.textContent = "▶";
+      a.appendChild(play);
+      const catLabel = document.createElement("span");
+      catLabel.className = "tag " + (v.category === "food" ? "t-green" : v.category === "transport" ? "t-ink" : v.category === "experience" ? "t-gold" : "t-red");
+      catLabel.textContent = v.category === "transport" ? "Getting Around" : v.category === "experience" ? "Experiences" : v.category === "food" ? "Food" : "Meme";
+      a.appendChild(catLabel);
+      const title = document.createElement("span");
+      title.className = "title"; title.textContent = v.title;
+      a.appendChild(title);
+      container.appendChild(a);
+    });
+  };
+  populateSlider("transportSlider", "transport");
+  populateSlider("foodSlider", "food");
+  populateSlider("expSlider", "experience");
+  populateSlider("memeSlider", "meme");
+}
+
+document.getElementById("videoChips").addEventListener("click", e => {
+  const chip = e.target.closest(".chip");
+  if (chip) renderVideos(chip.dataset.filter);
+});
+
+loadInstagramData();
+
+/* Pillars -> filter the Videos section */
+document.querySelectorAll("[data-go]").forEach(btn => {
+  btn.addEventListener("click", () => {
+    const filter = btn.dataset.go;
+    document.getElementById("videos").scrollIntoView({ behavior: "smooth" });
+    renderVideos(filter);
+  });
+});
+
+
+/* =========================================================
+   2) LOCAL ROUTES
+   ========================================================= */
+const ROUTES = {
+  oldtown: {
+    tab: "Old Town Bangkok",
+    tag: "Bangkok", tagCls: "t-red",
+    name: "Old Town Bangkok",
+    intro: "From royal temples to Yaowarat at night. The ultimate Bangkok experience through local eyes.",
+    best: "Weekday. Start early to beat both the heat and the crowds.",
+    getThere: "MRT Sam Yot or Sanam Chai. Walk or take a tuk-tuk between spots.",
+    pace: "Full day · walking & exploring",
+    stops: [
+      { time: "09:00", place: "Wat Pho", query: "Wat Pho Bangkok",
+        text: "The giant reclining Buddha, before the midday crowds arrive.",
+        tip: "Cover your shoulders and knees." },
+      { time: "11:00", place: "Grand Palace", query: "Grand Palace Bangkok",
+        text: "The historic heart of Bangkok, filled with stunning architecture and intricate Thai craftsmanship.",
+        tip: "Strict dress code: no sleeveless tops or shorts." },
+      { time: "14:00", place: "Tha Tien ferry → Wat Arun", query: "Tha Tien Pier Bangkok",
+        text: "The cross-river ferry costs a few baht. It's how locals get across, not a tour boat.",
+        tip: "Wat Arun looks best from the water, so look back halfway across." },
+      { time: "16:00", place: "Golden Mount (Wat Saket)", query: "Golden Mount Wat Saket Bangkok",
+        text: "Around 300 steps up for the best sunset view over the old town.",
+        tip: "Ring the bells on the way up for good luck." },
+      { time: "18:30", place: "Yaowarat (Chinatown)", query: "Yaowarat Road Bangkok",
+        text: "Neon lights, sizzling woks, and some of the best street food in the world after dark.",
+        tip: "Follow the longest queues—that's where the locals are eating." }
+    ],
+    alt: "Visiting Friday to Sunday? You can also check out Khlong Ong Ang canal walking street nearby for live music and night snacks."
+  },
+
+  sukhumvit: {
+    tab: "Middle Sukhumvit",
+    tag: "Bangkok", tagCls: "t-ink",
+    name: "Middle Sukhumvit",
+    intro: "Glass towers on top, a working city underneath. Fresh markets, canal boats and office-worker lunch spots between Asok and Ekkamai.",
+    best: "Any day. Start at 6:30AM for the market.",
+    getThere: "MRT Khlong Toei or Queen Sirikit National Convention Centre.",
+    pace: "Full day · walking + transport",
+    stops: [
+      { time: "06:30", place: "Khlong Toei Market", query: "Khlong Toei Market Bangkok",
+        text: "Bangkok's biggest fresh market, where a lot of the city's restaurants buy their ingredients. Loud, wet and completely real.",
+        tip: "Wear shoes you don't mind getting wet." },
+      { time: "08:00", place: "Benjakitti Forest Park", query: "Benjakitti Forest Park Bangkok",
+        text: "An elevated skywalk over wetlands, with skyscrapers all around. Locals jog and cycle here before work.",
+        tip: "Bring water. There isn't much shade on the skywalk." },
+      { time: "11:30", place: "Pier 21 Food Court, Terminal 21 Asok", query: "Pier 21 Food Court Terminal 21 Asok",
+        text: "Where office workers eat lunch. Top up a card at the counter, point at what you want, and pay close to street-food prices.",
+        tip: "Leftover credit gets refunded at the counter." },
+      { time: "13:30", place: "Khlong Saen Saep canal boat", query: "Asok Pier Khlong Saen Saep Bangkok",
+        text: "Walk to Asok pier and ride the canal boat east to Thonglor pier. Fast, cheap, a little splashy, and how locals beat the traffic.",
+        tip: "Pull up the plastic sheet on the side when another boat passes." },
+      { time: "15:00", place: "Thonglor & Ekkamai backstreets", query: "Thonglor Bangkok",
+        text: "Cafés in old houses, vinyl shops and small design stores tucked down the sois between Thonglor and Ekkamai.",
+        tip: "Walk the small sois, not the main road." },
+      { time: "18:30", place: "Dinner in the Thonglor sois", query: "Thonglor Soi 55 Bangkok",
+        text: "Thai-Chinese dinner, then a drink at one of the small bars along Thonglor.",
+        tip: "" }
+    ]
+  },
+
+  outside: {
+    tab: "Outside Sukhumvit",
+    tag: "Bangkok", tagCls: "t-green",
+    name: "Outside Sukhumvit",
+    intro: "Two sides of Bangkok most visitors never see: a jungle 'island' in the river and an old Thonburi food neighborhood.",
+    best: "Saturday or Sunday. The floating market only opens on weekends.",
+    getThere: "Ferry from Wat Khlong Toei Nok pier, a short Grab from MRT Khlong Toei.",
+    pace: "Full day · bike + Grab",
+    stops: [
+      { time: "08:00", place: "Ferry to Bang Krachao", query: "Wat Khlong Toei Nok Pier",
+        text: "A five-minute boat across the Chao Phraya, and the skyline turns into trees. Locals call it Bangkok's green lung.",
+        tip: "" },
+      { time: "08:30", place: "Bike the raised paths", query: "Bang Krachao bike rental",
+        text: "Rent a bike near the pier and ride narrow concrete paths through mangroves, banana trees and village houses.",
+        tip: "The paths are narrow and have no railings. Go slow." },
+      { time: "09:30", place: "Sri Nakhon Khuean Khan Park", query: "Sri Nakhon Khuean Khan Park",
+        text: "Lakes, shady trails and a bird-watching tower.",
+        tip: "" },
+      { time: "11:00", place: "Bang Nam Phueng Floating Market", query: "Bang Nam Phueng Floating Market",
+        text: "A small weekend market by the canal, mostly Thai families. Snacks, plants, herbal drinks and desserts.",
+        tip: "Have lunch here, then ride back to the pier." },
+      { time: "15:00", place: "Talat Phlu", query: "Talat Phlu Bangkok",
+        text: "Take a Grab to this old Thonburi neighborhood, built around a market and packed with long-running family food shops. Come hungry and graze.",
+        tip: "Follow the queues. Locals know which stall is best." }
+    ],
+    alt: "Going on a weekday? Head north instead: breakfast at Or Tor Kor Market (MRT Kamphaeng Phet), then cafés and street food in Ari (BTS Ari)."
+  },
+
+  chiangmai: {
+    tab: "Chiang Mai",
+    tag: "North", tagCls: "t-gold",
+    name: "Chiang Mai",
+    intro: "Skip the elephant selfies. This is how people who grew up here spend a Saturday in Chiang Mai.",
+    best: "Saturday or Sunday. Jing Jai Market is on weekend mornings.",
+    getThere: "Grab, or a red songthaew (rot daeng). Agree on the price before you get in.",
+    pace: "Full day · easy",
+    stops: [
+      { time: "07:00", place: "Jing Jai Market", query: "Jing Jai Market Chiang Mai",
+        text: "A weekend farmers' market with organic produce, handmade crafts and good coffee. Have breakfast here.",
+        tip: "Come early, before it gets hot." },
+      { time: "09:30", place: "Wat Umong", query: "Wat Umong Chiang Mai",
+        text: "A forest temple around 700 years old, with tunnels you can walk through and quiet trees everywhere.",
+        tip: "Read the little sayings hung on the trees." },
+      { time: "12:00", place: "Khao soi at a local shop", query: "khao soi Chiang Mai",
+        text: "Northern curry noodles. Skip the fancy places and look for plastic stools and a line of locals.",
+        tip: "Add pickled mustard greens, shallots and lime." },
+      { time: "14:00", place: "Warorot Market (Kad Luang)", query: "Warorot Market Chiang Mai",
+        text: "Where locals buy northern food to take home: sai ua sausage, nam prik noom chili dip and kaeb moo pork crackling.",
+        tip: "Next door is Ton Lamyai flower market." },
+      { time: "18:00", place: "Chang Phuak Gate night food", query: "Chang Phuak Gate Chiang Mai",
+        text: "Street food by the north gate of the old city. Look for the famous khao kha moo (braised pork leg) stall run by the lady in the cowboy hat.",
+        tip: "Go hungry. There's a lot more than one stall." }
+    ],
+    alt: "Got half a day extra? Go 30 minutes south to Lamphun, our home turf. See the next tab."
+  },
+
+  lamphun: {
+    tab: "Lamphun",
+    tag: "North · Our home turf", tagCls: "t-red",
+    name: "Lamphun",
+    intro: "Thirty minutes from Chiang Mai and older than it. Quiet, slow, and almost no tourists make it here.",
+    best: "Any day. An easy half day from Chiang Mai.",
+    getThere: "30–40 minutes from Chiang Mai by car or Grab, or take the slow local train to Lamphun station.",
+    pace: "Half day · relaxed",
+    stops: [
+      { time: "09:00", place: "Wat Phra That Hariphunchai", query: "Wat Phra That Hariphunchai Lamphun",
+        text: "One of the most important temples in northern Thailand, with a golden chedi around a thousand years old, and without the crowds.",
+        tip: "Dress respectfully. It's a very active temple." },
+      { time: "10:30", place: "Hariphunchai National Museum", query: "Hariphunchai National Museum Lamphun",
+        text: "Right by the temple. Short, cool, and it explains the Mon kingdom that ruled here before Lanna.",
+        tip: "National museums are often closed Monday and Tuesday, so check before you go." },
+      { time: "12:00", place: "Khanom jeen nam ngiao", query: "khanom jeen nam ngiao Lamphun",
+        text: "Northern rice noodles in a tomato and pork broth. A proper local lunch.",
+        tip: "" },
+      { time: "13:30", place: "Wat Chamthewi (Wat Kukut)", query: "Wat Chamthewi Lamphun",
+        text: "Ancient stepped brick chedis lined with Buddha images in small niches. Nothing in Bangkok looks like this.",
+        tip: "" },
+      { time: "15:00", place: "Longan to take home", query: "Lamphun longan shop",
+        text: "Lamphun is longan country. Pick up dried longan or longan juice before you head back.",
+        tip: "Fresh longan is in season around July and August." }
+    ]
+  },
+
+  secretroute: {
+    tab: "🔓 Secret Local Old Town Eat Guide",
+    tag: "Exclusive Guide", tagCls: "t-red",
+    name: "Secret Local Old Town Eat Guide",
+    intro: "The ultimate underground food crawl: historic morning markets, legendary pushcart curries, century-old fish balls, and charcoal-grilled snacks known only to lifelong Bangkokians.",
+    best: "Morning to late night. Bring an empty stomach.",
+    getThere: "Exact secret coordinates & pins included.",
+    pace: "Full day · elite food crawl",
+    stops: [
+      { time: "08:00", place: "Trok Mo Market (Morning Market)", query: "Trok Mo Market Bangkok",
+        text: "A historic morning market tucked near the Giant Swing where locals source fresh ingredients and traditional snacks. No tour groups, just pure neighborhood life.",
+        tip: "Go early around 7-8 AM. By midday it's all wrapped up." },
+      { time: "10:30", place: "Mit Ko Yuan (มิตรโกหย่วน)", query: "Mit Ko Yuan Bangkok",
+        text: "A legendary historic shophouse serving timeless Thai-Western comfort dishes and classic stir-fries that haven't changed in decades.",
+        tip: "Try their signature stewed beef or pork stew with rice. Come slightly early to grab a table." },
+      { time: "12:30", place: "Lim Lao Ngow (Original Branch)", query: "Lim Lao Ngow Original Bangkok",
+        text: "The legendary fishball noodle stall that started it all. Bouncy, handmade fishballs with incredible texture and rich broth.",
+        tip: "Order the dry noodles (bamee haeng) with extra fishballs." },
+      { time: "14:30", place: "Lim Lao Sa (ลิ้มเหลาซา)", query: "Lim Lao Sa Bangkok",
+        text: "Another heritage fishball institution in the old town area, offering a comforting, deeply savory bowl of noodles paired with top-tier crispy fish skin.",
+        tip: "Pair your noodles with their famous crispy fish skin." },
+      { time: "16:30", place: "Jek Pui Curry (เจ๊กปุ๊ย)", query: "Jek Pui Curry Bangkok",
+        text: "The famous standing-only curry stall on a quiet alley. No tables—just plastic stools lined up on the street and incredible yellow curry over rice.",
+        tip: "Get there right when they open to secure a stool, or be prepared to stand and eat!" },
+      { time: "19:00", place: "Pa Thong Ko Yang (Savoey / เสวย)", query: "Pa Thong Ko Yang Wang Burapha Bangkok",
+        text: "Grilled Chinese crullers (youtiao) served with warm, sweet pandan custard. Crispy on the outside, fluffy inside, and charred over charcoal.",
+        tip: "The queue gets long fast, so put your name down and wait nearby." }
+    ]
+  }
+};
+
+const routeTabs  = document.getElementById("routeTabs");
+const routePanel = document.getElementById("routePanel");
+
+Object.entries(ROUTES).forEach(([key, r], i) => {
+  const b = document.createElement("button");
+  b.className = "chip" + (i === 0 ? " active" : "") + (r.isLocked ? " chip-secret" : "");
+  b.dataset.route = key;
+  b.textContent = r.tab;
+  routeTabs.appendChild(b);
+});
+
+function mapsUrl(q) {
+  return "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(q);
+}
+
+function renderRoute(key) {
+  const r = ROUTES[key];
+  
+  const stops = r.stops.map(s => `
+    <li class="stop-item">
+      <span class="time">${s.time}</span>
+      <div>
+        <h4>${s.place}</h4>
+        <p>${s.text}</p>
+        ${s.tip ? `<p class="tip">Local tip: ${s.tip}</p>` : ""}
+        <a class="map-link" href="${mapsUrl(s.query || s.place)}" target="_blank" rel="noopener">Open in Maps →</a>
+      </div>
+    </li>`).join("");
+
+  routePanel.innerHTML = `
+    <div class="route-head">
+      <div>
+        <span class="tag ${r.tagCls}">${r.tag}</span>
+        <h3>${r.name}</h3>
+        <p>${r.intro}</p>
+      </div>
+      <dl class="route-meta">
+        <div><dt>Best time</dt><dd>${r.best}</dd></div>
+        <div><dt>Getting there</dt><dd>${r.getThere}</dd></div>
+        <div><dt>Pace</dt><dd>${r.pace}</dd></div>
+      </dl>
+    </div>
+    <ol class="stops">${stops}</ol>
+    ${r.alt ? `<p class="route-alt"><strong>Swap it up:</strong> ${r.alt}</p>` : ""}
+  `;
+
+  routeTabs.querySelectorAll(".chip").forEach(c => c.classList.toggle("active", c.dataset.route === key));
+}
+
+routeTabs.addEventListener("click", e => {
+  const chip = e.target.closest(".chip");
+  if (chip) renderRoute(chip.dataset.route);
+});
+
+renderRoute("oldtown");
+
+/* =========================================================
+   3) NAV, COOKIE, YEAR
+   ========================================================= */
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+menuBtn.addEventListener("click", () => {
+  const open = navLinks.classList.toggle("open");
+  menuBtn.setAttribute("aria-expanded", open);
+});
+navLinks.querySelectorAll("a").forEach(a => a.addEventListener("click", () => {
+  navLinks.classList.remove("open");
+  menuBtn.setAttribute("aria-expanded", "false");
+}));
+
+const cookie = document.getElementById("cookie");
+if (!localStorage.getItem("thi-cookie-ok")) cookie.classList.add("show");
+document.getElementById("cookieOk").addEventListener("click", () => {
+  localStorage.setItem("thi-cookie-ok", "1");
+  cookie.classList.remove("show");
+});
+
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
